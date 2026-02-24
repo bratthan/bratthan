@@ -10,7 +10,7 @@
 ---
 
 ### 🚀 About Me:
-- 🎓 **Education:** Software Engineering Student at [Your University Name].
+- 🎓 **Education:** Software Engineering Student at **Eastern Mediterranean University (EMU)**.
 - 💻 **Focus Area:** Data analysis, predictive modeling, and Python-based solutions.
 - 🎯 **Featured Project:** [Student-Performance-Predictor](https://github.com/bratthan/Student-Performance-Predictor) - A Python tool automating CGPA calculations.
 - 🌱 **Currently Learning:** Data manipulation and analysis using **Python, NumPy, and Pandas**.
